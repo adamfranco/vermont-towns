@@ -86,3 +86,16 @@ The server needs PHP 8.5 with `mbstring` and `pdo_sqlite` (on Ubuntu, the
 **Backups:** everything people enter is in `var/visits.sqlite`. Copy it with
 `sqlite3 var/visits.sqlite ".backup visits-backup.sqlite"`, which is safe while
 the app is running.
+
+## License
+
+Copyright © 2026 Adam Franco
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. It comes with no warranty. See [LICENSE](LICENSE) for the details.
+
+Leaflet, in `public/vendor/leaflet`, has
+[its own license](public/vendor/leaflet/LICENSE). The boundary data comes from
+the [Vermont Center for Geographic Information](https://vcgi.vermont.gov/).

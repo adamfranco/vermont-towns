@@ -2,6 +2,7 @@
     "name": "adamfranco/vermont-towns",
     "description": "Track which Vermont municipalities you have visited.",
     "type": "project",
+    "license": "GPL-3.0-or-later",
     "require": {
         "php": "^8.5",
         "ext-mbstring": "*",
