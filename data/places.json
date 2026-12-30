@@ -1,0 +1,1282 @@
+{
+  "5000911800": {
+    "name": "Canaan",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001127100": {
+    "name": "Franklin",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001105425": {
+    "name": "Berkshire",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001133025": {
+    "name": "Highgate",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001159125": {
+    "name": "Richford",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001300860": {
+    "name": "Alburgh",
+    "kind": "Town",
+    "county": "Grand Isle"
+  },
+  "5000952750": {
+    "name": "Norton",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5000902125": {
+    "name": "Averill",
+    "kind": "Unorganized town",
+    "county": "Essex"
+  },
+  "5001933775": {
+    "name": "Holland",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001936325": {
+    "name": "Jay",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001973525": {
+    "name": "Troy",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5000939700": {
+    "name": "Lemington",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001335875": {
+    "name": "Isle La Motte",
+    "kind": "Town",
+    "county": "Grand Isle"
+  },
+  "5000902162": {
+    "name": "Avery's Gore",
+    "kind": "Gore",
+    "county": "Essex"
+  },
+  "5000976562": {
+    "name": "Warren's Gore",
+    "kind": "Gore",
+    "county": "Essex"
+  },
+  "5000976337": {
+    "name": "Warner's Grant",
+    "kind": "Grant",
+    "county": "Essex"
+  },
+  "5001164600": {
+    "name": "Sheldon",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001946450": {
+    "name": "Morgan",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5000939775": {
+    "name": "Lewis",
+    "kind": "Unorganized town",
+    "county": "Essex"
+  },
+  "5001171725": {
+    "name": "Swanton",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001350650": {
+    "name": "North Hero",
+    "kind": "Town",
+    "county": "Grand Isle"
+  },
+  "5001124050": {
+    "name": "Enosburgh",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001980200": {
+    "name": "Westfield",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001913150": {
+    "name": "Charleston",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001161750": {
+    "name": "Saint Albans Town",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001909850": {
+    "name": "Brownington",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001125225": {
+    "name": "Fairfield",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5000906325": {
+    "name": "Bloomfield",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5000908725": {
+    "name": "Brighton",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001935575": {
+    "name": "Irasburg",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001940525": {
+    "name": "Lowell",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001102500": {
+    "name": "Bakersfield",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001161675": {
+    "name": "Saint Albans City",
+    "kind": "City",
+    "county": "Franklin"
+  },
+  "5001981700": {
+    "name": "Westmore",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5000925975": {
+    "name": "Ferdinand",
+    "kind": "Unorganized town",
+    "county": "Essex"
+  },
+  "5000910075": {
+    "name": "Brunswick",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001504375": {
+    "name": "Belvidere",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5001127700": {
+    "name": "Georgia",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001900475": {
+    "name": "Albany",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001329275": {
+    "name": "Grand Isle",
+    "kind": "Town",
+    "county": "Grand Isle"
+  },
+  "5001577425": {
+    "name": "Waterville",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5001124925": {
+    "name": "Fairfax",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5000547725": {
+    "name": "Newark",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5001126500": {
+    "name": "Fletcher",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001903550": {
+    "name": "Barton",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5000571575": {
+    "name": "Sutton",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5001928075": {
+    "name": "Glover",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5000745250": {
+    "name": "Milton",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000921250": {
+    "name": "East Haven",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001916300": {
+    "name": "Craftsbury",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001511500": {
+    "name": "Cambridge",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5000564075": {
+    "name": "Sheffield",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5001367000": {
+    "name": "South Hero",
+    "kind": "Town",
+    "county": "Grand Isle"
+  },
+  "5000929125": {
+    "name": "Granby",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001930175": {
+    "name": "Greensboro",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5000510450": {
+    "name": "Burke",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000780350": {
+    "name": "Westford",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5001537075": {
+    "name": "Johnson",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5001585375": {
+    "name": "Wolcott",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5000773975": {
+    "name": "Underhill",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000583500": {
+    "name": "Wheelock",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000930775": {
+    "name": "Guildhall",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5000975175": {
+    "name": "Victory",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5001535050": {
+    "name": "Hyde Park",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5001546675": {
+    "name": "Morristown",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5000531825": {
+    "name": "Hardwick",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000569925": {
+    "name": "Stannard",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000537900": {
+    "name": "Kirby",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5001570525": {
+    "name": "Stowe",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5001523725": {
+    "name": "Elmore",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5000541725": {
+    "name": "Lyndon",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000575700": {
+    "name": "Walden",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000941425": {
+    "name": "Lunenburg",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5000736700": {
+    "name": "Jericho",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000562200": {
+    "name": "Saint Johnsbury",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000915250": {
+    "name": "Concord",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5002385525": {
+    "name": "Woodbury",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002386125": {
+    "name": "Worcester",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000706550": {
+    "name": "Bolton",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000577125": {
+    "name": "Waterford",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5002311350": {
+    "name": "Calais",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000762050": {
+    "name": "Saint George",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000502875": {
+    "name": "Barnet",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5002344500": {
+    "name": "Middlesex",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000554400": {
+    "name": "Peacham",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5002318550": {
+    "name": "Duxbury",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000713300": {
+    "name": "Charlotte",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000734600": {
+    "name": "Huntington",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5002376975": {
+    "name": "Waterbury",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002343600": {
+    "name": "Marshfield",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002321925": {
+    "name": "East Montpelier",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002346225": {
+    "name": "Moretown",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002346000": {
+    "name": "Montpelier",
+    "kind": "City",
+    "county": "Washington"
+  },
+  "5000170075": {
+    "name": "Starksboro",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000530550": {
+    "name": "Groton",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5002355825": {
+    "name": "Plainfield",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000145550": {
+    "name": "Monkton",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5002325825": {
+    "name": "Fayston",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002305650": {
+    "name": "Berlin",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000126300": {
+    "name": "Ferrisburgh",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5002303250": {
+    "name": "Barre Town",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000710300": {
+    "name": "Buels Gore",
+    "kind": "Gore",
+    "county": "Chittenden"
+  },
+  "5001753425": {
+    "name": "Orange",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5002303175": {
+    "name": "Barre City",
+    "kind": "City",
+    "county": "Washington"
+  },
+  "5000109025": {
+    "name": "Bristol",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001773075": {
+    "name": "Topsham",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000174650": {
+    "name": "Vergennes",
+    "kind": "City",
+    "county": "Addison"
+  },
+  "5000148700": {
+    "name": "New Haven",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000153950": {
+    "name": "Panton",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000176075": {
+    "name": "Waltham",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000140075": {
+    "name": "Lincoln",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001776750": {
+    "name": "Washington",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000100325": {
+    "name": "Addison",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001715700": {
+    "name": "Corinth",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000183275": {
+    "name": "Weybridge",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001713525": {
+    "name": "Chelsea",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000144350": {
+    "name": "Middlebury",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000159650": {
+    "name": "Ripton",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000108575": {
+    "name": "Bridport",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000116000": {
+    "name": "Cornwall",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001774950": {
+    "name": "Vershire",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5001779975": {
+    "name": "West Fairlee",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5001725675": {
+    "name": "Fairlee",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000131525": {
+    "name": "Hancock",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001773675": {
+    "name": "Tunbridge",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000162575": {
+    "name": "Salisbury",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5002760100": {
+    "name": "Rochester",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5000165050": {
+    "name": "Shoreham",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5001770675": {
+    "name": "Strafford",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5002705800": {
+    "name": "Bethel",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5001772400": {
+    "name": "Thetford",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5002760850": {
+    "name": "Royalton",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5000153725": {
+    "name": "Orwell",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5002155450": {
+    "name": "Pittsfield",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002763775": {
+    "name": "Sharon",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002770375": {
+    "name": "Stockbridge",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002752900": {
+    "name": "Norwich",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002702725": {
+    "name": "Barnard",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002105200": {
+    "name": "Benson",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002732275": {
+    "name": "Hartford",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002137685": {
+    "name": "Killington",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002708275": {
+    "name": "Bridgewater",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002180875": {
+    "name": "West Haven",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002125375": {
+    "name": "Fair Haven",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002732425": {
+    "name": "Hartland",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002756050": {
+    "name": "Plymouth",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002165275": {
+    "name": "Shrewsbury",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002758375": {
+    "name": "Reading",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002784925": {
+    "name": "Windsor",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002175925": {
+    "name": "Wallingford",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002147200": {
+    "name": "Mount Holly",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002154250": {
+    "name": "Pawlet",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002116825": {
+    "name": "Danby",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002147425": {
+    "name": "Mount Tabor",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002782000": {
+    "name": "Weston",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002701300": {
+    "name": "Andover",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002769550": {
+    "name": "Springfield",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5000361000": {
+    "name": "Rupert",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000317725": {
+    "name": "Dorset",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000355000": {
+    "name": "Peru",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000339025": {
+    "name": "Landgrove",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5002540225": {
+    "name": "Londonderry",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002528900": {
+    "name": "Grafton",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002584850": {
+    "name": "Windham",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5000362875": {
+    "name": "Sandgate",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000385075": {
+    "name": "Winhall",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000342850": {
+    "name": "Manchester",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5002536175": {
+    "name": "Jamaica",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002573300": {
+    "name": "Townshend",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002581400": {
+    "name": "Westminster",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5000301450": {
+    "name": "Arlington",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000371425": {
+    "name": "Sunderland",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5002570750": {
+    "name": "Stratton",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002509475": {
+    "name": "Brookline",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002576225": {
+    "name": "Wardsboro",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5000363550": {
+    "name": "Shaftsbury",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000327962": {
+    "name": "Glastenbury",
+    "kind": "Unorganized town",
+    "county": "Bennington"
+  },
+  "5002565762": {
+    "name": "Somerset",
+    "kind": "Unorganized town",
+    "county": "Windham"
+  },
+  "5002557700": {
+    "name": "Putney",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002548400": {
+    "name": "Newfane",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002517875": {
+    "name": "Dover",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002518325": {
+    "name": "Dummerston",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5000304825": {
+    "name": "Bennington",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000385675": {
+    "name": "Woodford",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000363175": {
+    "name": "Searsburg",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5002584700": {
+    "name": "Wilmington",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002543375": {
+    "name": "Marlboro",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002507900": {
+    "name": "Brattleboro",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5000358600": {
+    "name": "Readsboro",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000357025": {
+    "name": "Pownal",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5000369775": {
+    "name": "Stamford",
+    "kind": "Town",
+    "county": "Bennington"
+  },
+  "5002583950": {
+    "name": "Whitingham",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002531150": {
+    "name": "Halifax",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002530925": {
+    "name": "Guilford",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002574800": {
+    "name": "Vernon",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5001145850": {
+    "name": "Montgomery",
+    "kind": "Town",
+    "county": "Franklin"
+  },
+  "5001523500": {
+    "name": "Eden",
+    "kind": "Town",
+    "county": "Lamoille"
+  },
+  "5000942475": {
+    "name": "Maidstone",
+    "kind": "Town",
+    "county": "Essex"
+  },
+  "5000714875": {
+    "name": "Colchester",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000517125": {
+    "name": "Danville",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5000785150": {
+    "name": "Winooski",
+    "kind": "City",
+    "county": "Chittenden"
+  },
+  "5002311125": {
+    "name": "Cabot",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000764300": {
+    "name": "Shelburne",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000759275": {
+    "name": "Richmond",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000733475": {
+    "name": "Hinesburg",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5002756350": {
+    "name": "Pomfret",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002785975": {
+    "name": "Woodstock",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002161225": {
+    "name": "Rutland City",
+    "kind": "City",
+    "county": "Rutland"
+  },
+  "5000710675": {
+    "name": "Burlington",
+    "kind": "City",
+    "county": "Chittenden"
+  },
+  "5001707600": {
+    "name": "Braintree",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5001758075": {
+    "name": "Randolph",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000724175": {
+    "name": "Essex",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5000561525": {
+    "name": "Ryegate",
+    "kind": "Town",
+    "county": "Caledonia"
+  },
+  "5001748175": {
+    "name": "Newbury",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5000766175": {
+    "name": "South Burlington",
+    "kind": "City",
+    "county": "Chittenden"
+  },
+  "5000784475": {
+    "name": "Williston",
+    "kind": "Town",
+    "county": "Chittenden"
+  },
+  "5001784175": {
+    "name": "Williamstown",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5001709325": {
+    "name": "Brookfield",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5001707375": {
+    "name": "Bradford",
+    "kind": "Town",
+    "county": "Orange"
+  },
+  "5002156875": {
+    "name": "Poultney",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002172925": {
+    "name": "Tinmouth",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002177950": {
+    "name": "Wells",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002144800": {
+    "name": "Middletown Springs",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002783050": {
+    "name": "West Windsor",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002713675": {
+    "name": "Chester",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002712250": {
+    "name": "Cavendish",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002702575": {
+    "name": "Baltimore",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5002777500": {
+    "name": "Weathersfield",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5001948925": {
+    "name": "Newport Town",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001917350": {
+    "name": "Derby",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001916150": {
+    "name": "Coventry",
+    "kind": "Town",
+    "county": "Orleans"
+  },
+  "5001948850": {
+    "name": "Newport City",
+    "kind": "City",
+    "county": "Orleans"
+  },
+  "5002350275": {
+    "name": "Northfield",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002375325": {
+    "name": "Waitsfield",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002560250": {
+    "name": "Rockingham",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5002501900": {
+    "name": "Athens",
+    "kind": "Town",
+    "county": "Windham"
+  },
+  "5000129575": {
+    "name": "Granville",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5002360625": {
+    "name": "Roxbury",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5002376525": {
+    "name": "Warren",
+    "kind": "Town",
+    "county": "Washington"
+  },
+  "5000128600": {
+    "name": "Goshen",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000183800": {
+    "name": "Whiting",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5000139325": {
+    "name": "Leicester",
+    "kind": "Town",
+    "county": "Addison"
+  },
+  "5002114350": {
+    "name": "Chittenden",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002171050": {
+    "name": "Sudbury",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002134450": {
+    "name": "Hubbardton",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002111950": {
+    "name": "Castleton",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002135425": {
+    "name": "Ira",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002107750": {
+    "name": "Brandon",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002155600": {
+    "name": "Pittsford",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002182300": {
+    "name": "West Rutland",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002157250": {
+    "name": "Proctor",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002161300": {
+    "name": "Rutland Town",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002144125": {
+    "name": "Mendon",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002114500": {
+    "name": "Clarendon",
+    "kind": "Town",
+    "county": "Rutland"
+  },
+  "5002741275": {
+    "name": "Ludlow",
+    "kind": "Town",
+    "county": "Windsor"
+  },
+  "5000724400": {
+    "name": "Essex Junction",
+    "kind": "City",
+    "county": "Chittenden"
+  }
+}

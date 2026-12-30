@@ -1,0 +1,12 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %}{{ error.title }}{% endblock %}
+{% block bodyClass %}page{% endblock %}
+
+{% block body %}
+<main>
+    <h1>{{ error.title }}</h1>
+    <p>{{ error.description }}</p>
+    <p><a href="/">Go to your map</a></p>
+</main>
+{% endblock %}

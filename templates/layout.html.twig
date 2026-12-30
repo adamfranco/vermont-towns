@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>{% block title %}Vermont towns{% endblock %}</title>
+    <link rel="icon" href="{{ asset('/assets/icon.svg') }}" type="image/svg+xml">
+    {% block styles %}{% endblock %}
+    <link rel="stylesheet" href="{{ asset('/assets/style.css') }}">
+</head>
+<body class="{% block bodyClass %}{% endblock %}">
+{% block body %}{% endblock %}
+</body>
+</html>

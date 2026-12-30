@@ -1,0 +1,79 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %}Account · Vermont towns{% endblock %}
+{% block bodyClass %}page{% endblock %}
+
+{% block body %}
+<main>
+    <p><a href="/">← Back to the map</a></p>
+    <h1>{{ user.username }}</h1>
+    {% if flash.notice is defined %}<p class="notice" role="status">{{ flash.notice }}</p>{% endif %}
+    {% if flash.error is defined %}<p class="error" role="alert">{{ flash.error }}</p>{% endif %}
+
+    <section>
+        <h2>Share your map</h2>
+        <form method="post" action="/account/sharing">
+            <input type="hidden" name="csrfToken" value="{{ csrfToken }}">
+            {% if shareUrl %}
+                <p>Anyone with this link can see your username and which places you’ve visited, but not your dates or notes.</p>
+                <label>Public link <input readonly value="{{ shareUrl }}"></label>
+                <button name="shared" value="0">Stop sharing</button>
+                <small>If you share again later, you’ll get a different link.</small>
+            {% else %}
+                <p>Your map is private. Sharing creates a link that shows your username and which places you’ve visited, but not your dates or notes.</p>
+                <button name="shared" value="1">Create a public link</button>
+            {% endif %}
+        </form>
+    </section>
+
+    {% if user.isAdmin %}
+    <section>
+        <h2>Invite someone</h2>
+        {% if flash.inviteUrl is defined %}
+            <label class="notice">Send them this link. It works once and won’t be shown again.
+                <input readonly value="{{ flash.inviteUrl }}">
+            </label>
+        {% endif %}
+        <form method="post" action="/account/invites">
+            <input type="hidden" name="csrfToken" value="{{ csrfToken }}">
+            <button>Create an invite link</button>
+        </form>
+        {% if invites %}
+            <h3>Not used yet</h3>
+            <ul class="invites">
+                {% for invite in invites %}
+                <li>
+                    Expires {{ invite.expires_at|date('F j, g:i a') }}
+                    <form method="post" action="/account/invites/{{ invite.id }}/revoke">
+                        <input type="hidden" name="csrfToken" value="{{ csrfToken }}">
+                        <button>Cancel invite</button>
+                    </form>
+                </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </section>
+    {% endif %}
+
+    <section>
+        <h2>Change your password</h2>
+        <form method="post" action="/account/password">
+            <input type="hidden" name="csrfToken" value="{{ csrfToken }}">
+            <input type="hidden" name="username" value="{{ user.username }}" autocomplete="username">
+            <label>Current password
+                <input name="currentPassword" type="password" autocomplete="current-password" required>
+            </label>
+            <label>New password <small>At least {{ minPasswordLength }} characters</small>
+                <input name="newPassword" type="password" autocomplete="new-password"
+                       minlength="{{ minPasswordLength }}" required>
+            </label>
+            <button>Change password</button>
+        </form>
+    </section>
+
+    <form method="post" action="/logout">
+        <input type="hidden" name="csrfToken" value="{{ csrfToken }}">
+        <button>Sign out</button>
+    </form>
+</main>
+{% endblock %}

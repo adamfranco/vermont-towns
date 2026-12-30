@@ -1,0 +1,52 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %}{{ owner.username }}’s Vermont towns{% endblock %}
+{% block bodyClass %}map-page{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ asset('/vendor/leaflet/leaflet.css') }}">
+    <script src="{{ asset('/vendor/leaflet/leaflet.js') }}" defer></script>
+    <script src="{{ asset('/assets/map.js') }}" type="module"></script>
+{% endblock %}
+
+{% block body %}
+<header>
+    <h1>{{ owner.username }}’s Vermont</h1>
+    <p id="progress"><strong>{{ visits|length }}</strong> of {{ places.count }} visited</p>
+    <select id="find" aria-label="Find a place">
+        <option value="">Find a place…</option>
+        {% for id, name in places.names %}
+        <option value="{{ id }}">{{ name }}</option>
+        {% endfor %}
+    </select>
+    {% if editable %}<a href="/account">Account</a>{% endif %}
+</header>
+<main>
+    <div id="map" data-places-url="{{ asset('/data/places.geojson') }}"></div>
+    <aside id="panel" aria-live="polite">
+        <p id="hint">Choose a place on the map{{ editable ? ' to record a visit' }}.</p>
+        <div id="details" hidden>
+            <button id="close" aria-label="Close">×</button>
+            <h2 id="place-name"></h2>
+            <p id="place-kind"></p>
+            <p id="place-status"></p>
+            {% if editable %}
+            <form id="visit-form">
+                <label>First visited <small>Optional</small>
+                    <input name="visitedOn" type="date" max="{{ 'now'|date('Y-m-d') }}">
+                </label>
+                <label>Notes <small>Optional</small>
+                    <textarea name="notes" rows="5" maxlength="{{ maxNotesLength }}"></textarea>
+                </label>
+                <p id="visit-error" class="error" role="alert" hidden></p>
+                <button id="save" class="primary"></button>
+                <button id="remove" type="button">Remove visit</button>
+            </form>
+            {% endif %}
+        </div>
+    </aside>
+</main>
+<script id="page-data" type="application/json">
+{{- {editable: editable, csrfToken: csrfToken, visits: visits}|json_encode(constant('JSON_FORCE_OBJECT') b-or constant('JSON_HEX_TAG') b-or constant('JSON_HEX_AMP'))|raw -}}
+</script>
+{% endblock %}
